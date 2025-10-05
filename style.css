@@ -1,0 +1,195 @@
+
+@import url("https://fonts.googleapis.com/css?family=Allura|Liu+Jian+Mao+Cao&display=swap");
+
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:wght@100&display=swap');
+
+
+html {
+      height: 100vh;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Lora, Georgia, Times New Roman;
+      text-align: center;
+      background: rgb(3, 89, 3);
+      color: white;
+      padding: 25px;
+      /* https://www.w3schools.com/CSSref/func_radial-gradient.php */
+      /* https://stackoverflow.com/questions/36879331/changing-the-center-point-of-a-radial-gradient-in-css */
+      /* https://stackoverflow.com/questions/2869212/css3-gradient-background-set-on-body-doesnt-stretch-but-instead-repeats#2870024 */
+      background-image: radial-gradient(
+          ellipse at center 150%,
+          #009000,
+          #008000,
+          #007000,
+          #006000,
+          #005000,
+          #004000,
+          #003000,
+          #002000,
+          #001000);
+
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1 {
+
+      font-size: 7em;
+      font-weight: 700;
+      text-shadow: 5px 5px #111;
+    }
+
+    #game {
+      margin-top: -10em;
+    }
+
+    .player-section {
+      margin-top: 10em;
+    }
+
+    .controls {
+      margin-top: 4em;
+    }
+
+    .hand {
+      margin: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: -5em;
+    }
+
+
+
+    button {
+      margin: 12px;
+      padding: 12px 25px;
+      font-size: 15px;
+      cursor: pointer;
+      border-radius: 4px;
+      font-family: Lora, Georgia, Times New Roman;
+    }
+
+    #status {
+      font-size: 20px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background-color: white;
+      height: 105px;
+      width: 75px;
+      min-width: 75px;
+      border: 1px solid black;
+      border-radius: 5px;
+      position: relative;
+      font-size: 1.2em;
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    }
+    .black {
+      color: black;
+    }
+
+    .red {
+      color: red;
+    }
+
+    .top {
+      position: absolute;
+      top: 5px;
+      left: 5px;
+    }
+
+    .middle {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2em;
+    }
+
+    .bottom {
+      position: absolute;
+      bottom: 5px;
+      right: 5px;
+      transform: rotate(180deg);
+    }
+    .card-back {
+      background-color: rgb(33, 33, 174);
+    }
+    .card-back img {
+      width: 50%;
+ 
+      transform: rotate(45deg);
+      /* padding: 20px; */
+      margin: auto 0;
+      margin-top: -40px;
+      z-index: 2;
+      position: absolute;
+    }
+    .card-back img:nth-of-type(1) {
+      transform: rotate(225deg);
+      margin-top: 40px;
+    }
+    /* https://bicyclecards.com/how-to-play/blackjack */
+    .card-back-inner {
+      /* https://css-tricks.com/snippets/css/text-rotation/ */
+      /* transform: rotate(45deg); */
+      color: white;
+      font-size: 1em;
+    }
+
+    /* https://stackoverflow.com/questions/11851395/how-to-display-the-first-3-list-items-and-hide-the-rest-with-css-nth-child */
+    /* https://www.w3schools.com/cssref/sel_nth-of-type.php */
+    .card:nth-of-type(1n+2) {
+      margin: -50px;
+    }
+
+    .card:nth-of-type(1) {
+      transform: rotate(-10deg);
+    }
+
+    .card:nth-of-type(2) {
+      transform: rotate(0deg);
+    }
+
+    .card:nth-of-type(3) {
+      transform: rotate(10deg);
+      margin-left: 10px;
+      margin-top: -40px;
+    }
+
+    .card:nth-of-type(4) {
+      transform: rotate(20deg);
+      margin-left: 10px;
+      margin-top: -20px;
+    }
+    
+    .card:nth-of-type(5) {
+      transform: rotate(30deg);
+      margin-left: 10px;
+      margin-top: 10px;
+    }
+
+    .card:nth-of-type(6) {
+      transform: rotate(40deg);
+      margin-left: 10px;
+      margin-top: 60px;
+    }
+
+    .card.card-back {
+      transform: rotate(10deg);
+      margin: 20px;
+      z-index: 1;
+    }
+
+    #player-hand.hand {
+      transform: rotate(-16deg);
+    }
